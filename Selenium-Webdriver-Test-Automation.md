@@ -1,3 +1,26 @@
+Finding the elements in WebDriver is completed utilizing the "findElement(By.locator())" method. The code's "locator" part is just like some of the locators previously discussed within the Selenium IDE chapters of these guides. Infact, it's recommended which you find GUI components using IDE and when successfully identified and export the code to webdriver.
+
+Listed here is a test code that finds a element by its identity. Any Domain name can be used while the Starting URL.
+
+package mypackage;
+import org.openqa.selenium.By;
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.firefox.FirefoxDriver;
+public class myclass {
+ 
+    public static void main(String[] args) {
+        WebDriver driver = new FirefoxDriver();
+        String baseUrl = "domain.com";
+        String tagName = "";
+ 
+        driver.get(baseUrl);
+        tagName = driver.findElement(By.id("email")).getTagName();
+        System.out.println(tagName);
+        driver.close();
+        System.exit(0);
+
+Selenium Webdriver Can be a successor of Selenium RC. It does exactly the same work, in an alternative way: instead of adding a JavaScript code into the browser to replicate user steps, it uses the browser’s local support for robot (unique for every single visitor). Likewise, rather than a dictionary-based API (used in Selenium RC), it gives the easier object oriented API.
+
 Everyone desires a better job.However determining how you'll be able to get to the next level will be arduous. However do you get a much better job? What are employers yearning for within the space of education? Will software testing training online extremely assist you get a higher job, or is it simply a scam to steal your cash and waste your time? Here, i am going to show you the way online training courses will assist you rise within the ranks as well as get a handle on skills that may assist you shine at your job.
 
 **What Are you Looking For?**
@@ -9,9 +32,9 @@ Don't frame selenium training online classes or software training online as some
 
 **Which type of Training do You Need for bright future?**
 
-Depending on what field you are in, you'll have totally different specialized training. Basic online Training, webdriver training and different online selenium training video tutorials that teach you what you wish to grasp to avoid the curse of tech support and be competitive within the marketplace area unit necessary. These provide you with associate understanding regarding a way to troubleshoot your computer and network connection, how to run specific software like Microsoft workplace, run diagnostics and facilitate prevent time and corporations cash.
+Depending on what field you are in, you'll have totally different specialized training. Basic Selenium online Training, Selenium webdriver training and different online selenium training video tutorials that teach you what you wish to grasp to avoid the curse of tech support and be competitive within the marketplace area unit necessary. These provide you with associate understanding regarding a way to troubleshoot your computer and network connection, how to run specific software like Microsoft workplace, run diagnostics and facilitate prevent time and corporations cash.
 
-Now you recognize however an selenium training videos online can assist you realize a better robust job and make you more engaging to employers. No matter what field you are in, you need training to urge a handle on the talents you would like to be competitive. Employers are searching for employees who can take the initiative on their own, spends their own time improving themselves, and shows you have the correct stuff to urge the job.
+Now <a href="http://seleniumwebdrivertrainings.com/selenium-webdriver-training-tutorials-online/">you recognize</a> however an selenium webdriver training tutorials online can assist you realize a better robust job and make you more engaging to employers. No matter what field you are in, you need Selenium training to urge a handle on the talents you would like to be competitive. Employers are searching for employees who can take the initiative on their own, spends their own time improving themselves, and shows you have the correct stuff to urge the job.
 
 Never accept that you just need to keep in a dead end job once there are affordable choices out there that may assist you move informed the career ladder and lead a better life. look into online selenium training videos and selenium training tutorials nowadays and see what is on the market for you!
 
