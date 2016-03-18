@@ -27,7 +27,7 @@ Will software testing training online extremely assist you get a higher job, or 
 
 **What Are you Looking For?**
 
-Many people are out there searching for a new job, however they're not they are not they don't seem to be specifically sure what employers are craving for. do you want a degree to urge a decent job? will Online selenium training classes <a href="http://itelearn.com/course/selenium-training-video-tutorials/">improve your probabilities</a>of getting a job?
+Many people are out there searching for a new job, however they're not they are not they don't seem to be specifically sure what employers are craving for. do you want a degree to urge a decent job? will Online selenium training classes <a href="http://itelearn.com/course/selenium-training-video-tutorials/">improve your probabilities</a> of getting a job?
 
 Contrary to the usual belief that you just want a degree to induce a decent job, you actually do not. Certifications and skills and expertise will prove to employers that you just have the correct stuff to try to to the job. don't ever let the lack of an advanced degree keep you from pursuing a career rather than a job that you just don't need.
 
@@ -64,5 +64,3 @@ Below is the list of topics that have been covered extensively in the video page
 *     Selenium Interview Preparation and Resume
 *     Selenium SVN & Maven
 *     Selenium Integration with Jenkins
-
-ITeLearn is a leading online training platform that helps thousands of professionals world-wide in mastering Manual Testing, HP QTP/UFT, Selenium, Java, ISTQB, Mobile App Testing, Python, Security Testing and many more IT and Software Testing Skills that helps in achieving their career goals and growth.
